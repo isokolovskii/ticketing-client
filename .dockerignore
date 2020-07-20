@@ -1,0 +1,8 @@
+node_modules
+.gitignore
+dev.Dockerfile
+.dockerignore
+yarn-error.log
+.node-version
+__test__
+.next
