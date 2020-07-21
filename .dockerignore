@@ -6,3 +6,7 @@ yarn-error.log
 .node-version
 __test__
 .next
+.eslintrc
+.eslintignore
+.prettierrc
+.prettierignore

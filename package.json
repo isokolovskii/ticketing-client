@@ -4,12 +4,28 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "start:dev": "next"
+    "start:dev": "next",
+    "start": "next start",
+    "build": "next build",
+    "lint": "eslint --ext .jsx,.js --fix .",
+    "nibble": "eslint-nibble --ext .jsx,.js ."
   },
   "dependencies": {
+    "babel-eslint": "^10.1.0",
     "bootstrap": "^4.5.0",
     "next": "^9.4.4",
     "react": "^16.13.1",
     "react-dom": "^16.13.1"
+  },
+  "devDependencies": {
+    "eslint": "^7.5.0",
+    "eslint-config-prettier": "^6.11.0",
+    "eslint-nibble": "^5.1.0",
+    "eslint-plugin-import": "^2.22.0",
+    "eslint-plugin-jsx-a11y": "^6.3.1",
+    "eslint-plugin-prefer-arrow": "^1.2.1",
+    "eslint-plugin-prettier": "^3.1.4",
+    "eslint-plugin-react": "^7.20.3",
+    "prettier": "^2.0.5"
   }
 }
