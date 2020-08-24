@@ -1,4 +1,4 @@
-import { memo, useState, useCallback } from 'react'
+import React, { memo, useState, useCallback } from 'react'
 import Router from 'next/router'
 
 import { useRequest } from '../../hooks'
@@ -46,5 +46,7 @@ const SignUpForm = memo(() => {
     </form>
   )
 })
+
+SignUpForm.displayName = 'SignUp'
 
 export default SignUpForm

@@ -1,3 +1,29 @@
-import 'bootstrap/dist/css/bootstrap.css'
+import React from 'react'
 
-export default ({ Component, pageProps }) => <Component {...pageProps} />
+import 'bootstrap/dist/css/bootstrap.css'
+import { buildClient } from '../api'
+import { Header } from '../components'
+
+const App = ({ Component, pageProps, currentUser }) => (
+  <div>
+    <Header currentUser={currentUser} />
+    <Component {...pageProps} />
+  </div>
+)
+
+App.getInitialProps = async (appContext) => {
+  const client = buildClient(appContext.ctx)
+  const { data } = await client.get('/api/users/currentuser')
+
+  let pageProps
+  if (appContext.Component.getInitialProps) {
+    pageProps = await appContext.Component.getInitialProps(appContext.ctx)
+  }
+
+  return {
+    pageProps,
+    ...data,
+  }
+}
+
+export default App
