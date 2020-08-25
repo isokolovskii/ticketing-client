@@ -11,8 +11,8 @@ const SignOut = memo(() => {
     onSuccess: () => Router.push('/'),
   })
 
-  useEffect(async () => {
-    await signOut()
+  useEffect(() => {
+    signOut()
   }, [])
 
   return <div>Signing you out...</div>
