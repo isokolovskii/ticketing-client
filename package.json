@@ -11,10 +11,10 @@
     "nibble": "eslint-nibble --ext .jsx,.js ."
   },
   "dependencies": {
-    "axios": "^0.19.2",
+    "axios": "^0.30.2",
     "babel-eslint": "^10.1.0",
     "bootstrap": "^4.5.0",
-    "next": "^9.4.4",
+    "next": "^14.2.35",
     "react": "^16.13.1",
     "react-dom": "^16.13.1"
   },
